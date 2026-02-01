@@ -1,0 +1,18 @@
+def find_maximum(numbers):
+    # Handle empty list case
+    if not numbers:
+        return None
+    
+    # Initialize the maximum with the first element of the list
+    max_val = numbers[0]
+    
+    # Iterate through the list starting from the second element
+    for num in numbers[1:]:
+        if num > max_val:
+            max_val = num
+            
+    return max_val
+
+# Example usage:
+my_list = [40,56,78,44,80]
+print(f"The maximum number is: {find_maximum(my_list)}")
